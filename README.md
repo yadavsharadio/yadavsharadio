@@ -1,10 +1,10 @@
 <div align="right">
 <!--light-->
-<a href="https://your-resume-link.com#gh-light-mode-only"  target="_blank">
+<a href="https://github.com/yadavsharadio/yadavsharadresume/blob/main/Sharad%20Yadav%20-%20AI%20ML%20Engineer.pdf#gh-light-mode-only"  target="_blank">
     <img src="https://img.shields.io/badge/View Resume📥-dark?style=for-the-badge&color=ffffff#gh-light-mode-only"">
   </a>
 <!--dark-->
-  <a href="https://your-resume-link.com#gh-dark-mode-only"  target="_blank">
+  <a href="https://github.com/yadavsharadio/yadavsharadresume/blob/main/Sharad%20Yadav%20-%20AI%20ML%20Engineer.pdf#gh-dark-mode-only"  target="_blank">
     <img src="https://img.shields.io/badge/View Resume📥-dark?style=for-the-badge&color=17181c#gh-dark-mode-only">
   </a>
 </div>

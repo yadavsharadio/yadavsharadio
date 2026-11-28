@@ -8,6 +8,7 @@
     <img src="https://img.shields.io/badge/View Resume📥-dark?style=for-the-badge&color=17181c#gh-dark-mode-only">
   </a>
 </div>
+<!-- https://github.com/alexandresanlim/Badges4-README.md-Profile -->
 <div align="center">
 <!--light-->
   <a href="https://linkedin.com/in/yourprofile#gh-light-mode-only" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-ffffff?style=for-the-badge&logo=linkedin&logoColor=black#gh-light-mode-only" alt="LinkedIn"></a> <a href="https://github.com/yadavsharadio#gh-light-mode-only" target="_blank"><img src="https://img.shields.io/badge/-Instagram-ffffff?style=for-the-badge&logo=instagram&logoColor=black#gh-light-mode-only" alt="GitHub"></a> <a href="mailto:youremail@example.com#gh-light-mode-only" target="_blank"><img src="https://img.shields.io/badge/-Email-ffffff?style=for-the-badge&logo=gmail&logoColor=black#gh-light-mode-only" alt="Email"></a> <a href="https://twitter.com/yourhandle#gh-light-mode-only" target="_blank"><img src="https://img.shields.io/badge/Threads-ffffff?style=for-the-badge&logo=X&logoColor=black#gh-light-mode-only" alt="Twitter"></a>
